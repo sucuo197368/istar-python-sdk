@@ -4,6 +4,8 @@ A single-file, standard-library client for [iSTAR](https://istar.website/agents/
 
 ## Global procurement pilot · 全球采购公告
 
+[Browse 500 notice IDs by field · 六类采购索引、买家委托与服务商入驻](tenders/README.md)
+
 [Register free and verify your email for the CSV](https://istar.website/agents/opportunities?lang=en&utm_source=github&utm_medium=referral&utm_campaign=tenders500#download) · [免费注册并验证邮箱，领取 CSV](https://istar.website/agents/opportunities?lang=zh-CN&utm_source=github&utm_medium=referral&utm_campaign=tenders500#download)
 
 The 16 Dec 2026 snapshot contains 500 external notices from EU TED and the World Bank across 56 region labels. Public search and API access remain open. Check amendments, eligibility and local closing times at source. Submit bids there. No affiliation or award is implied.
