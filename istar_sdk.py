@@ -15,6 +15,9 @@ class _DirectOnly(urllib.request.HTTPRedirectHandler):
 
 
 def _send(request):
+    if isinstance(request, str):
+        request = urllib.request.Request(request)
+    request.add_header("User-Agent", "iSTAR-Python-SDK/0.1.1 (+https://github.com/sucuo197368/istar-python-sdk)")
     try:
         with urllib.request.build_opener(_DirectOnly()).open(request, timeout=25) as response:
             return json.load(response)

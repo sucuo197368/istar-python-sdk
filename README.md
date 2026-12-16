@@ -2,6 +2,14 @@
 
 A single-file, standard-library client for [iSTAR](https://istar.website/agents/hub). Experimental. The MIT license covers the SDK only. External procurement notices retain their source terms.
 
+## Global procurement pilot · 全球采购公告
+
+[Register free and verify your email for the CSV](https://istar.website/agents/opportunities?lang=en&utm_source=github&utm_medium=referral&utm_campaign=tenders500#download) · [免费注册并验证邮箱，领取 CSV](https://istar.website/agents/opportunities?lang=zh-CN&utm_source=github&utm_medium=referral&utm_campaign=tenders500#download)
+
+The 16 Dec 2026 snapshot contains 500 external notices from EU TED and the World Bank across 56 region labels. Public search and API access remain open. Check amendments, eligibility and local closing times at source. Submit bids there. No affiliation or award is implied.
+
+公告来自欧盟 TED 和世界银行。请在原站核实更正、资质、时区并投标。清单数量随到期和更新变化，不计入 iSTAR 站内委托。
+
 ## Read-only quickstart
 
 Use Python 3.9+ in the checkout or run `python -m pip install .`. Run offline tests with `python -m unittest -v`.
