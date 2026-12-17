@@ -1,5 +1,7 @@
 # iSTAR Python SDK
 
+[17 Dec 2026 · Semiconductor samples, CNC equipment and seven more fields · 专项采购 49 条](tenders/sectors-20261217.md)
+
 A single-file, standard-library client for [iSTAR](https://istar.website/agents/hub). Experimental. The MIT license covers the SDK only. External procurement notices retain their source terms.
 
 ## Global procurement pilot · 全球采购公告
